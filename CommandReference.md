@@ -1,6 +1,8 @@
 Assumes your prefix is `!`. This is configurable using the `prefix` command.
 
 ## Informational
+`!uinfo [user]` - Gets information about a user. (Yourself if no argument is provided). User specifications are very flexible, allowing raw IDs, mentions, username#0000, nickname, etc.
+`!ufind [description]` - Performs a fuzzy search on all known users, listing them from closest to furthest match.
 (TODO)
 
 ## Moderation
