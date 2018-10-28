@@ -3,11 +3,11 @@ Assumes your prefix is `!`. This is configurable using the `prefix` command.
 ## Informational
 `!uinfo [user]` - Gets information about a user. (Yourself if no argument is provided). User specifications are very flexible, allowing raw IDs, mentions, username#0000, nickname, etc.  
 `!ufind [description]` - Performs a fuzzy search on all known users, listing them from closest to furthest match.  
-`!channels` - Lists all the channels in the guild.
-`!cinfo [name]` - Displays information about a channel from the guild. If no channel is specified, it displays the information about the current channel.
-`!emoji [name]` - Fetches information about the given emoji, this supports both discord and unicode emojis checking all guilds the bot is in. 
-`!ginfo` - Display information about the current guild.
-`!roles` Displays all the roles in the current guild.
+`!channels` - Lists all the channels in the guild.  
+`!cinfo [name]` - Displays information about a channel from the guild. If no channel is specified, it displays the information about the current channel.  
+`!emoji [name]` - Fetches information about the given emoji, this supports both Discord and Unicode emojis checking all guilds the bot is in.   
+`!ginfo` - Display information about the current guild.  
+`!roles` Displays all the roles in the current guild.  
 `!rinfo [name]` - Displays information about a particular role in the current guild. If no role is specified, information about the default role is displayed.
 
 ## Moderation
